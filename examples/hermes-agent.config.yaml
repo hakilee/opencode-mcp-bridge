@@ -1,0 +1,14 @@
+# Snippet for ~/.hermes/config.yaml (Hermes Agent).
+# Append this to your existing config under the top-level `mcp_servers` key.
+# Hermes auto-discovers tools on config change; no service restart needed.
+mcp_servers:
+  opencode_bridge:
+    command: python3
+    args:
+      - /absolute/path/to/opencode_mcp_bridge.py
+    env:
+      # ${VAR} is interpolated from the gateway process env / ~/.hermes/.env.
+      OPENCODE_API_URL: ${OPENCODE_API_URL}
+    enabled: true
+    connect_timeout: 15
+    timeout: 600

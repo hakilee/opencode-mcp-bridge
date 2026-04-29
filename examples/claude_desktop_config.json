@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "opencode": {
+      "command": "python3",
+      "args": ["/absolute/path/to/opencode_mcp_bridge.py"],
+      "env": {
+        "OPENCODE_API_URL": "http://localhost:4096"
+      }
+    }
+  }
+}

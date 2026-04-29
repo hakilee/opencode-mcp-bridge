@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+.env.local
+*.log
+.DS_Store
+.idea/
+.vscode/
+.omc/
+.claude/
